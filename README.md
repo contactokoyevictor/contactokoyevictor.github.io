@@ -1,4 +1,4 @@
-# Victor Okoye — Portfolio
+# Victor Okoye portfolio
 
 Personal portfolio for employers and recruiters. Static site, free to host on GitHub Pages.
 
